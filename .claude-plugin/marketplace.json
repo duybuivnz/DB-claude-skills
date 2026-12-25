@@ -6,8 +6,10 @@
   "plugins": [
     {
       "name": "vercel-find-skills",
-      "source": "./",
-      "description": "Bộ công cụ tìm kiếm và khám phá Claude skills"
+      "source": "./plugins/vercel-find-skills",
+      "description": "Bo cong cu tim kiem va kham pha Claude skills",
+      "version": "1.0.0"
     }
   ]
 }
+
