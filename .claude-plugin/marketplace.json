@@ -1,0 +1,13 @@
+{
+  "name": "my-custom-skills",
+  "owner": {
+    "name": "Personal"
+  },
+  "plugins": [
+    {
+      "name": "vercel-find-skills",
+      "source": "./",
+      "description": "Bộ công cụ tìm kiếm và khám phá Claude skills"
+    }
+  ]
+}
