@@ -1,0 +1,6 @@
+{
+  "name": "vercel-find-skills",
+  "description": "Tìm kiếm và gợi ý cài đặt các skill từ hệ sinh thái skills.sh",
+  "version": "1.0.0",
+  "skills": "./skills/"
+}
